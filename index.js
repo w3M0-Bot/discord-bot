@@ -9,7 +9,7 @@ const client = new Client({
     ] 
 });
 
-const TOKEN = 'MTU4MTYwNzYyODk5ODcwNTI3NA.G0W2KT.N1PyWOUIjoVh8bI7OB5J8ilgNpTtxm0EbCpzg4';
+const TOKEN = 'MTU4MTYwNzYyODk5ODcwNTI3NA.GQZghR.GMRCVNs2ytKadyFIG3hduVt5RGRoA29hFsAHqA';
 const PREFIX = '!';
 
 client.on('ready', () => {
